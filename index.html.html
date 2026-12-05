@@ -1,0 +1,2002 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LANKA SAMAJ KARMI SOCIETY | Lanka, Assam</title>
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            emerald: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b',
+            },
+            indigo: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              900: '#1e1b4b',
+              950: '#131136',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    /* Custom subtle animations and scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+    }
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.7; }
+      70% { transform: scale(1.25); opacity: 0; }
+      100% { transform: scale(1.25); opacity: 0; }
+    }
+    .pulse-ring::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 9999px;
+      background-color: #10b981;
+      z-index: -1;
+      animation: pulseRing 2s infinite;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-600 selection:text-white">
+
+  <!-- Toast Notification Banner -->
+  <div id="toast-container" class="fixed top-20 right-4 z-[100] flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Top Utility Bar -->
+  <div class="bg-indigo-950 text-slate-200 text-xs py-2 px-4 border-b border-indigo-900">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-emerald-400 shrink-0"></i>
+        <span>Goshai Colony Road, Ward No. 2, Lanka, Assam 782446</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+919387794119" class="hover:text-emerald-400 flex items-center gap-1 transition">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-emerald-400"></i>
+          <span>Primary: +91 93877 94119</span>
+        </a>
+        <span class="text-indigo-700 hidden sm:inline">|</span>
+        <a href="tel:+916001628095" class="hover:text-emerald-400 hidden sm:flex items-center gap-1 transition">
+          <i data-lucide="building-2" class="w-3.5 h-3.5 text-emerald-400"></i>
+          <span>Office: +91 60016 28095</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 md:w-11 md:h-11 rounded-xl bg-gradient-to-br from-emerald-600 to-indigo-900 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition">
+            <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <span class="font-display font-extrabold text-sm sm:text-base md:text-lg tracking-tight text-indigo-950 block leading-tight">
+              LANKA SAMAJ KARMI SOCIETY
+            </span>
+            <span class="text-[11px] font-medium text-emerald-700 block">
+              Lanka, Assam • Regd. Social Welfare NGO
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden xl:flex items-center gap-6 text-sm font-medium text-slate-600">
+          <a href="#home" class="hover:text-emerald-600 transition">Home</a>
+          <a href="#ngo-details" class="hover:text-emerald-600 transition">NGO Details</a>
+          <a href="#leadership" class="hover:text-emerald-600 transition">Leadership</a>
+          <a href="#notices" class="hover:text-emerald-600 transition">Notices</a>
+          <a href="#programs" class="hover:text-emerald-600 transition">Programs</a>
+          <a href="#gallery" class="hover:text-emerald-600 transition">Gallery</a>
+        </nav>
+
+        <!-- Header Action Buttons -->
+        <div class="flex items-center gap-2 sm:gap-2.5">
+          <a href="tel:+919387794119" title="Call +91 93877 94119" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100 font-semibold text-xs transition border border-emerald-200">
+            <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+            <span>Call</span>
+          </a>
+          <a href="https://wa.me/919387794119?text=Hello%20Lanka%20Samaj%20Karmi%20Society,%20I%20would%20like%20to%20connect." target="_blank" rel="noopener" title="Chat on WhatsApp" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#25D366]/10 text-[#128C7E] hover:bg-[#25D366]/20 font-semibold text-xs transition border border-[#25D366]/30">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+            <span>WhatsApp</span>
+          </a>
+          <button onclick="openModal('join-modal')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs sm:text-sm shadow-sm transition">
+            <i data-lucide="user-plus" class="w-4 h-4"></i>
+            <span>Join Us</span>
+          </button>
+          <button onclick="openAdminPortal()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-900 hover:bg-indigo-800 text-white font-semibold text-xs sm:text-sm shadow-sm transition">
+            <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
+            <span class="hidden md:inline">Admin Dashboard</span>
+            <span class="md:hidden">Admin</span>
+          </button>
+          <!-- Mobile Menu Button -->
+          <button onclick="toggleMobileMenu()" class="xl:hidden p-2 rounded-xl text-slate-600 hover:bg-slate-100">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden xl:hidden pb-4 pt-2 border-t border-slate-100">
+        <div class="grid grid-cols-2 gap-2 text-sm font-medium text-slate-700 mb-3">
+          <a href="#home" onclick="toggleMobileMenu()" class="px-3 py-2 rounded-lg hover:bg-slate-100">Home</a>
+          <a href="#ngo-details" onclick="toggleMobileMenu()" class="px-3 py-2 rounded-lg hover:bg-slate-100">NGO Details</a>
+          <a href="#leadership" onclick="toggleMobileMenu()" class="px-3 py-2 rounded-lg hover:bg-slate-100">Leadership</a>
+          <a href="#notices" onclick="toggleMobileMenu()" class="px-3 py-2 rounded-lg hover:bg-slate-100">Notices & News</a>
+          <a href="#programs" onclick="toggleMobileMenu()" class="px-3 py-2 rounded-lg hover:bg-slate-100">Recent Programs</a>
+          <a href="#gallery" onclick="toggleMobileMenu()" class="px-3 py-2 rounded-lg hover:bg-slate-100">Photo Gallery</a>
+        </div>
+        <div class="flex gap-2">
+          <a href="tel:+919387794119" class="flex-1 py-2.5 rounded-xl bg-emerald-600 text-white text-center text-xs font-semibold flex items-center justify-center gap-1.5">
+            <i data-lucide="phone" class="w-4 h-4"></i> Call Now
+          </a>
+          <a href="https://wa.me/919387794119?text=Hello%20Lanka%20Samaj%20Karmi%20Society" target="_blank" rel="noopener" class="flex-1 py-2.5 rounded-xl bg-[#25D366] text-white text-center text-xs font-semibold flex items-center justify-center gap-1.5">
+            <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN PUBLIC WEBSITE CONTENT -->
+  <main id="public-site">
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-br from-indigo-950 via-indigo-900 to-emerald-900 text-white py-14 sm:py-20 lg:py-24">
+      <!-- Subtle decorative background pattern -->
+      <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#10b981 1.5px, transparent 1.5px); background-size: 28px 28px;"></div>
+      
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <!-- Left Hero Column -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-emerald-300 text-xs sm:text-sm font-medium">
+              <i data-lucide="map-pin" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+              <span>Goshai Colony Road, Ward No. 2, Lanka, Assam 782446</span>
+            </div>
+
+            <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+              LANKA SAMAJ <span class="text-emerald-400">KARMI SOCIETY</span>
+            </h1>
+
+            <p class="text-slate-200 text-base sm:text-lg max-w-2xl leading-relaxed">
+              Dedicated to grassroots empowerment, education, healthcare outreach, women's self-reliance, and sustainable community welfare across Lanka and Hojai district, Assam.
+            </p>
+
+            <!-- Primary CTA Buttons: Join Us, Volunteer Work, MoU Request -->
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <button onclick="openModal('join-modal')" class="px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-indigo-950 font-bold text-sm sm:text-base shadow-lg shadow-emerald-950/40 flex items-center gap-2 transition transform hover:-translate-y-0.5">
+                <i data-lucide="user-plus" class="w-5 h-5"></i>
+                <span>Join Us (Membership)</span>
+              </button>
+
+              <button onclick="openModal('volunteer-modal')" class="px-5 py-3.5 rounded-xl bg-white/15 hover:bg-white/25 text-white border border-white/25 font-semibold text-sm sm:text-base flex items-center gap-2 transition">
+                <i data-lucide="hand-heart" class="w-5 h-5 text-emerald-300"></i>
+                <span>Volunteer Work</span>
+              </button>
+
+              <button onclick="openModal('mou-modal')" class="px-5 py-3.5 rounded-xl bg-indigo-800/80 hover:bg-indigo-700 text-white border border-indigo-400/30 font-semibold text-sm sm:text-base flex items-center gap-2 transition">
+                <i data-lucide="file-signature" class="w-5 h-5 text-emerald-300"></i>
+                <span>MoU Request</span>
+              </button>
+            </div>
+
+            <!-- Direct Contact Strip -->
+            <div class="pt-4 flex flex-wrap items-center gap-4 text-xs sm:text-sm text-slate-300">
+              <a href="tel:+919387794119" class="flex items-center gap-2 bg-black/25 hover:bg-black/40 px-3.5 py-2 rounded-lg border border-white/10 transition">
+                <i data-lucide="phone" class="w-4 h-4 text-emerald-400"></i>
+                <span>Helpline: <strong class="text-white">+91 93877 94119</strong></span>
+              </a>
+              <a href="tel:+916001628095" class="flex items-center gap-2 bg-black/25 hover:bg-black/40 px-3.5 py-2 rounded-lg border border-white/10 transition">
+                <i data-lucide="building" class="w-4 h-4 text-emerald-400"></i>
+                <span>Office: <strong class="text-white">+91 60016 28095</strong></span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Hero Column: Live Member Counter Card (Starts from 1287 onwards) -->
+          <div class="lg:col-span-5">
+            <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl border border-slate-100 relative overflow-hidden">
+              <div class="absolute top-0 right-0 w-32 h-32 bg-emerald-500/10 rounded-bl-full pointer-events-none"></div>
+              
+              <div class="flex items-center justify-between mb-4">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider">
+                  <span class="w-2 h-2 rounded-full bg-emerald-600 animate-ping"></span>
+                  Live Community Registry
+                </span>
+                <i data-lucide="users" class="w-6 h-6 text-indigo-600"></i>
+              </div>
+
+              <div class="my-4">
+                <p class="text-sm font-medium text-slate-500">Registered & Verified Active Members</p>
+                <div class="flex items-baseline gap-2 mt-1">
+                  <span id="live-member-counter" class="font-display text-5xl sm:text-6xl font-extrabold text-indigo-950 tracking-tight">1,288</span>
+                  <span class="text-emerald-600 font-bold text-lg">+ Members</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-2">
+                  Legacy baseline of <strong>1,287</strong> founding & regional members plus newly verified online & offline registrations.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3 pt-4 border-t border-slate-100">
+                <div class="bg-slate-50 p-3 rounded-2xl">
+                  <span class="text-xs text-slate-500 block">Ward & Base</span>
+                  <span class="font-bold text-sm text-indigo-950">Ward No. 2, Lanka</span>
+                </div>
+                <div class="bg-slate-50 p-3 rounded-2xl">
+                  <span class="text-xs text-slate-500 block">State & PIN</span>
+                  <span class="font-bold text-sm text-indigo-950">Assam - 782446</span>
+                </div>
+              </div>
+
+              <button onclick="openModal('join-modal')" class="mt-5 w-full py-3 rounded-xl bg-indigo-950 hover:bg-indigo-900 text-white font-semibold text-sm flex items-center justify-center gap-2 transition">
+                <span>Become Member #<span id="next-member-number">1289</span></span>
+                <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-400"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. DEDICATED NGO DETAILS SECTION (Editable from Admin Dashboard) -->
+    <section id="ngo-details" class="py-16 sm:py-20 bg-white border-b border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-4 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold uppercase tracking-wider">
+              About Our Organization
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-indigo-950">
+              NGO Details & Mission Overview
+            </h2>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Official organizational profile managed directly by the Lanka Samaj Karmi Society executive secretariat.
+            </p>
+            <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-100 space-y-2 text-sm">
+              <div class="flex items-start gap-2.5 text-emerald-950">
+                <i data-lucide="map-pin" class="w-4 h-4 text-emerald-600 mt-1 shrink-0"></i>
+                <div>
+                  <strong class="block">Registered Head Office:</strong>
+                  <span>Goshai Colony Road, Ward No. 2, Lanka, Dist. Hojai, Assam - 782446</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2.5 text-emerald-950 pt-1">
+                <i data-lucide="phone-call" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                <span>+91 93877 94119 / +91 60016 28095</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8">
+            <div class="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-sm">
+              <div class="flex items-center justify-between pb-4 mb-4 border-b border-slate-200">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="book-open-check" class="w-5 h-5 text-emerald-600"></i>
+                  <h3 class="font-display font-bold text-lg text-indigo-950">Official Charter & Social Objectives</h3>
+                </div>
+                <span class="text-xs text-slate-400 font-medium">CMS Verified</span>
+              </div>
+              <div id="ngo-details-content" class="text-slate-700 leading-relaxed space-y-4 text-sm sm:text-base whitespace-pre-line">
+                <!-- Dynamically populated from state -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. LEADERSHIP & EXECUTIVE COMMITTEE SECTION -->
+    <section id="leadership" class="py-16 sm:py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-2">
+            Executive Body
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-indigo-950">
+            President, Secretary & Leadership
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2">
+            Meet the dedicated office bearers guiding Lanka Samaj Karmi Society's social initiatives.
+          </p>
+        </div>
+
+        <div id="leadership-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          <!-- Dynamically rendered leader cards -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. DUAL NOTICE BOARD & ANNOUNCEMENT BOARD -->
+    <section id="notices" class="py-16 sm:py-20 bg-white border-y border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="inline-block px-3 py-1 rounded-full bg-indigo-100 text-indigo-800 text-xs font-bold uppercase tracking-wider mb-2">
+            Live Public Bulletins
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-indigo-950">
+            Notice Board & Announcements
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2">
+            Stay updated with official circulars, general body meetings, and upcoming community welfare drives.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8">
+          <!-- Official Notice Board -->
+          <div class="bg-slate-50 rounded-3xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+            <div class="bg-indigo-950 text-white px-6 py-4 flex items-center justify-between">
+              <div class="flex items-center gap-2.5">
+                <i data-lucide="clipboard-list" class="w-5 h-5 text-emerald-400"></i>
+                <h3 class="font-display font-bold text-lg">Official Notice Board</h3>
+              </div>
+              <span class="text-xs bg-white/15 px-2.5 py-1 rounded-full">Circulars</span>
+            </div>
+            <div id="notice-board-list" class="p-6 space-y-4 flex-1 max-h-[440px] overflow-y-auto">
+              <!-- Dynamically rendered notices -->
+            </div>
+          </div>
+
+          <!-- Public Announcement Board -->
+          <div class="bg-slate-50 rounded-3xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+            <div class="bg-emerald-700 text-white px-6 py-4 flex items-center justify-between">
+              <div class="flex items-center gap-2.5">
+                <i data-lucide="megaphone" class="w-5 h-5 text-emerald-200"></i>
+                <h3 class="font-display font-bold text-lg">Announcement Board</h3>
+              </div>
+              <span class="text-xs bg-white/20 px-2.5 py-1 rounded-full">Events & Updates</span>
+            </div>
+            <div id="announcement-board-list" class="p-6 space-y-4 flex-1 max-h-[440px] overflow-y-auto">
+              <!-- Dynamically rendered announcements -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RECENT PROGRAMS SHOWCASE -->
+    <section id="programs" class="py-16 sm:py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-2">
+              Ground Impact
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-indigo-950">
+              Recent Welfare Programs
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base mt-1">
+              Recent social service drives, relief camps, and awareness initiatives conducted by our members.
+            </p>
+          </div>
+          <button onclick="openModal('volunteer-modal')" class="self-start sm:self-auto px-4 py-2.5 rounded-xl bg-indigo-900 hover:bg-indigo-800 text-white text-sm font-semibold flex items-center gap-2 transition">
+            <i data-lucide="hand-heart" class="w-4 h-4 text-emerald-400"></i>
+            <span>Join Next Program as Volunteer</span>
+          </button>
+        </div>
+
+        <div id="recent-programs-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Dynamically rendered programs -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PHOTO GALLERY -->
+    <section id="gallery" class="py-16 sm:py-20 bg-white border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="inline-block px-3 py-1 rounded-full bg-indigo-100 text-indigo-800 text-xs font-bold uppercase tracking-wider mb-2">
+            Moments of Service
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-indigo-950">
+            Photo Gallery
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2">
+            Visual highlights from our community outreach, health camps, and social welfare events in Lanka, Assam.
+          </p>
+        </div>
+
+        <div id="photo-gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Dynamically rendered gallery items -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-indigo-950 text-slate-300 pt-14 pb-24 sm:pb-12 border-t border-indigo-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-indigo-900">
+        <!-- Col 1 -->
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-600 flex items-center justify-center text-white">
+              <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+            </div>
+            <span class="font-display font-extrabold text-lg text-white">LANKA SAMAJ KARMI SOCIETY</span>
+          </div>
+          <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+            Committed to inclusive social development, disaster relief, educational support, and civic welfare across Lanka and Hojai District, Assam.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a href="tel:+919387794119" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition">
+              <i data-lucide="phone" class="w-3.5 h-3.5"></i> Call +91 93877 94119
+            </a>
+            <a href="https://wa.me/919387794119?text=Hello%20Lanka%20Samaj%20Karmi%20Society" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-indigo-950 text-xs font-bold transition">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> WhatsApp Chat
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Address & Numbers -->
+        <div class="space-y-3 text-sm">
+          <h4 class="font-display font-bold text-white uppercase tracking-wider text-xs">Contact & Office</h4>
+          <p class="flex items-start gap-2.5 text-slate-300">
+            <i data-lucide="map-pin" class="w-4 h-4 text-emerald-400 mt-1 shrink-0"></i>
+            <span>Goshai Colony Road, Ward No. 2, Lanka, Assam 782446</span>
+          </p>
+          <p class="flex items-center gap-2.5">
+            <i data-lucide="phone" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+            <a href="tel:+919387794119" class="hover:text-white">+91 93877 94119</a>
+          </p>
+          <p class="flex items-center gap-2.5">
+            <i data-lucide="building-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+            <a href="tel:+916001628095" class="hover:text-white">Office: +91 60016 28095</a>
+          </p>
+        </div>
+
+        <!-- Col 3: Quick Actions -->
+        <div class="space-y-2.5 text-sm">
+          <h4 class="font-display font-bold text-white uppercase tracking-wider text-xs mb-3">Quick Links</h4>
+          <button onclick="openModal('join-modal')" class="block text-left hover:text-emerald-400 transition">→ Join Us (Membership Form)</button>
+          <button onclick="openModal('volunteer-modal')" class="block text-left hover:text-emerald-400 transition">→ Volunteer Work Registration</button>
+          <button onclick="openModal('mou-modal')" class="block text-left hover:text-emerald-400 transition">→ Submit MoU Request</button>
+          <button onclick="openAdminPortal()" class="block text-left text-emerald-400 hover:underline transition pt-1">→ Admin Dashboard Login</button>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-2">
+        <p>© 2026 LANKA SAMAJ KARMI SOCIETY. All Rights Reserved.</p>
+        <p>Goshai Colony Road, Ward No. 2, Lanka, Assam 782446</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING QUICK CONTACT BAR (Mobile/Desktop Left) -->
+  <div class="fixed bottom-4 left-4 z-40 flex items-center gap-2">
+    <a href="tel:+919387794119" title="Direct Call +91 93877 94119" class="w-12 h-12 rounded-full bg-indigo-900 hover:bg-indigo-800 text-white shadow-lg flex items-center justify-center border border-white/20 transition transform hover:scale-105">
+      <i data-lucide="phone" class="w-5 h-5 text-emerald-400"></i>
+    </a>
+    <a href="https://wa.me/919387794119?text=Hello%20Lanka%20Samaj%20Karmi%20Society,%20I%20need%20assistance." target="_blank" rel="noopener" title="WhatsApp Us" class="w-12 h-12 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-lg flex items-center justify-center transition transform hover:scale-105">
+      <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </a>
+  </div>
+
+  <!-- FLOATING AI HELP DESK WIDGET (Bottom Right) -->
+  <div class="fixed bottom-4 right-4 z-50">
+    <!-- Chat Window -->
+    <div id="helpdesk-window" class="hidden mb-3 w-[340px] sm:w-[370px] bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col">
+      <div class="bg-gradient-to-r from-indigo-950 to-emerald-800 text-white p-4 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-full bg-white/15 flex items-center justify-center">
+            <i data-lucide="bot" class="w-5 h-5 text-emerald-300"></i>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm">Society AI Help Desk</h4>
+            <span class="text-[11px] text-emerald-200 flex items-center gap-1">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Instant Support & Call Redirect
+            </span>
+          </div>
+        </div>
+        <button onclick="toggleHelpDesk()" class="p-1.5 rounded-lg hover:bg-white/10 text-slate-200">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Chat Messages -->
+      <div id="helpdesk-messages" class="p-4 space-y-3 max-h-64 overflow-y-auto bg-slate-50 text-xs sm:text-sm">
+        <div class="bg-white p-3 rounded-2xl rounded-tl-none border border-slate-200 shadow-sm text-slate-700">
+          Namaste! Welcome to <strong>LANKA SAMAJ KARMI SOCIETY</strong>. How can I assist you today? You can ask a quick question or connect directly with our team via Call or WhatsApp.
+        </div>
+      </div>
+
+      <!-- Quick Prompt Chips -->
+      <div class="px-3 py-2 bg-white border-t border-slate-100 flex flex-wrap gap-1.5">
+        <button onclick="askHelpDesk('address')" class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 text-slate-700 font-medium transition">Office Address</button>
+        <button onclick="askHelpDesk('join')" class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 text-slate-700 font-medium transition">How to Join?</button>
+        <button onclick="askHelpDesk('mou')" class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 text-slate-700 font-medium transition">Volunteer / MoU</button>
+      </div>
+
+      <!-- Direct Call & WhatsApp Redirect Bar -->
+      <div class="p-3 bg-indigo-50/70 border-t border-indigo-100 space-y-2">
+        <p class="text-[11px] font-semibold text-indigo-950 text-center">Direct Human Support & Redirect:</p>
+        <div class="grid grid-cols-2 gap-2">
+          <a href="tel:+919387794119" class="py-2 px-2.5 rounded-xl bg-indigo-900 hover:bg-indigo-800 text-white text-xs font-semibold flex items-center justify-center gap-1.5 transition">
+            <i data-lucide="phone-call" class="w-3.5 h-3.5 text-emerald-400"></i> Call Primary
+          </a>
+          <a href="https://wa.me/919387794119?text=Hello%20Lanka%20Samaj%20Karmi%20Society,%20I%20was%20redirected%20from%20your%20Help%20Desk." target="_blank" rel="noopener" class="py-2 px-2.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs font-semibold flex items-center justify-center gap-1.5 transition">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> WhatsApp
+          </a>
+        </div>
+        <a href="tel:+916001628095" class="block text-center text-[11px] text-indigo-800 hover:underline font-medium">
+          Or call Office Desk: +91 60016 28095
+        </a>
+      </div>
+    </div>
+
+    <!-- Floating Toggle Button -->
+    <button onclick="toggleHelpDesk()" class="relative pulse-ring ml-auto flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-xl transition">
+      <i data-lucide="headphones" class="w-5 h-5"></i>
+      <span>Help Desk</span>
+    </button>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 1: JOIN US (MEMBERSHIP REGISTRATION + PAYMENT SCANNER)          -->
+  <!-- ===================================================================== -->
+  <div id="join-modal" class="hidden fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-sm overflow-y-auto p-4 flex items-start sm:items-center justify-center">
+    <div class="bg-white rounded-3xl max-w-3xl w-full shadow-2xl border border-slate-200 overflow-hidden my-8">
+      <div class="bg-gradient-to-r from-indigo-950 to-emerald-800 text-white px-6 py-5 flex items-center justify-between">
+        <div>
+          <h3 class="font-display font-bold text-xl">Membership Application Form</h3>
+          <p class="text-xs text-emerald-200 mt-0.5">LANKA SAMAJ KARMI SOCIETY • Goshai Colony Road, Ward No. 2, Lanka</p>
+        </div>
+        <button onclick="closeModal('join-modal')" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form id="join-form" onsubmit="handleJoinSubmit(event)" class="p-6 sm:p-8 space-y-6">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Full Name *</label>
+            <input type="text" id="join-name" required placeholder="Enter applicant full name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Father's Name *</label>
+            <input type="text" id="join-father" required placeholder="Enter father's full name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Mother's Name *</label>
+            <input type="text" id="join-mother" required placeholder="Enter mother's full name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Contact Number *</label>
+            <input type="tel" id="join-phone" required placeholder="+91 XXXXX XXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Email ID *</label>
+            <input type="email" id="join-email" required placeholder="applicant@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Aadhaar Number *</label>
+            <input type="text" id="join-aadhaar-num" required maxlength="14" placeholder="12-digit Aadhaar Number" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 text-sm" />
+          </div>
+        </div>
+
+        <!-- Document & Photo Uploads -->
+        <div class="grid sm:grid-cols-2 gap-4 pt-2 border-t border-slate-100">
+          <div class="p-4 rounded-2xl bg-slate-50 border border-dashed border-slate-300">
+            <label class="block text-xs font-bold text-indigo-950 uppercase mb-1.5">Applicant Passport Photo *</label>
+            <input type="file" id="join-photo" accept="image/*" required class="text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-emerald-600 file:text-white hover:file:bg-emerald-700 cursor-pointer w-full" />
+            <p class="text-[11px] text-slate-500 mt-1">Clear front-facing photograph (JPG/PNG)</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-50 border border-dashed border-slate-300">
+            <label class="block text-xs font-bold text-indigo-950 uppercase mb-1.5">Aadhaar Card Photo *</label>
+            <input type="file" id="join-aadhaar-photo" accept="image/*" required class="text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-indigo-900 file:text-white hover:file:bg-indigo-800 cursor-pointer w-full" />
+            <p class="text-[11px] text-slate-500 mt-1">Clear photo of Aadhaar Card for verification</p>
+          </div>
+        </div>
+
+        <!-- Official Payment Scanner Box (Uploaded via Admin Dashboard) -->
+        <div class="rounded-2xl bg-emerald-50/70 border border-emerald-200 p-5 flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-36 h-36 bg-white p-2 rounded-2xl border border-emerald-200 shadow-sm shrink-0 flex items-center justify-center overflow-hidden">
+            <img id="public-payment-scanner-img" src="" alt="Payment QR Scanner" class="w-full h-full object-contain" />
+          </div>
+          <div class="space-y-2 flex-1 text-center sm:text-left">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-600 text-white text-[11px] font-bold uppercase">
+              Official Membership Fee Scanner
+            </span>
+            <h4 class="font-display font-bold text-indigo-950 text-base">Scan QR Code to Complete Membership Fee</h4>
+            <p class="text-xs text-slate-600">
+              Scan using any UPI app (GPay, PhonePe, Paytm, BHIM). Enter your UPI Transaction / UTR Reference ID below so our admin team can verify your documents and activate your membership.
+            </p>
+            <div class="pt-1">
+              <input type="text" id="join-utr" required placeholder="Enter UPI Transaction / UTR ID *" class="w-full px-3.5 py-2 rounded-xl bg-white border border-emerald-300 focus:ring-2 focus:ring-emerald-500 text-xs sm:text-sm" />
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-end gap-3 pt-2">
+          <button type="button" onclick="closeModal('join-modal')" class="px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-semibold text-sm hover:bg-slate-50">
+            Cancel
+          </button>
+          <button type="submit" class="px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md flex items-center gap-2">
+            <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+            <span>Submit Membership Application</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 2: VOLUNTEER WORK APPLICATION                                   -->
+  <!-- ===================================================================== -->
+  <div id="volunteer-modal" class="hidden fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-sm overflow-y-auto p-4 flex items-center justify-center">
+    <div class="bg-white rounded-3xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="bg-indigo-950 text-white px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="hand-heart" class="w-5 h-5 text-emerald-400"></i>
+          <h3 class="font-display font-bold text-lg">Volunteer Work Registration</h3>
+        </div>
+        <button onclick="closeModal('volunteer-modal')" class="p-1.5 rounded-lg hover:bg-white/10">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <form onsubmit="handleVolunteerSubmit(event)" class="p-6 space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Full Name *</label>
+          <input type="text" id="vol-name" required placeholder="Your full name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Contact Number *</label>
+            <input type="tel" id="vol-phone" required placeholder="+91 XXXXX XXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Email ID</label>
+            <input type="email" id="vol-email" placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Address / Ward *</label>
+          <input type="text" id="vol-address" required placeholder="Village / Ward / Town" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Preferred Area of Volunteer Work *</label>
+          <select id="vol-area" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+            <option>Health & Medical Relief Camps</option>
+            <option>Education & Youth Literacy</option>
+            <option>Disaster & Flood Relief Response</option>
+            <option>Environmental & Tree Plantation Drives</option>
+            <option>Women Empowerment & Skill Training</option>
+          </select>
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" onclick="closeModal('volunteer-modal')" class="px-4 py-2 rounded-xl border border-slate-300 text-sm font-semibold">Cancel</button>
+          <button type="submit" class="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold">Submit Volunteer Form</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 3: MoU REQUEST FORM                                             -->
+  <!-- ===================================================================== -->
+  <div id="mou-modal" class="hidden fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-sm overflow-y-auto p-4 flex items-center justify-center">
+    <div class="bg-white rounded-3xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="bg-emerald-800 text-white px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="file-signature" class="w-5 h-5 text-emerald-200"></i>
+          <h3 class="font-display font-bold text-lg">Institutional MoU Request</h3>
+        </div>
+        <button onclick="closeModal('mou-modal')" class="p-1.5 rounded-lg hover:bg-white/10">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <form onsubmit="handleMouSubmit(event)" class="p-6 space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Organization / Institution Name *</label>
+          <input type="text" id="mou-org" required placeholder="College, Trust, CSR Wing, or NGO name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Representative Name *</label>
+            <input type="text" id="mou-rep" required placeholder="Authorized person" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Contact Number *</label>
+            <input type="tel" id="mou-phone" required placeholder="+91 XXXXX XXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Official Email *</label>
+          <input type="email" id="mou-email" required placeholder="partnership@organization.org" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Proposed MoU Scope & Objectives *</label>
+          <textarea id="mou-details" rows="3" required placeholder="Describe the proposed collaboration, training, or joint welfare initiative..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm"></textarea>
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" onclick="closeModal('mou-modal')" class="px-4 py-2 rounded-xl border border-slate-300 text-sm font-semibold">Cancel</button>
+          <button type="submit" class="px-5 py-2 rounded-xl bg-indigo-900 hover:bg-indigo-800 text-white text-sm font-bold">Send MoU Request</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 4: GALLERY LIGHTBOX VIEWER                                      -->
+  <!-- ===================================================================== -->
+  <div id="lightbox-modal" onclick="closeModal('lightbox-modal')" class="hidden fixed inset-0 z-50 bg-black/90 p-4 flex items-center justify-center">
+    <div onclick="event.stopPropagation()" class="max-w-4xl w-full bg-slate-900 rounded-2xl overflow-hidden border border-slate-700 shadow-2xl">
+      <div class="flex items-center justify-between px-4 py-3 bg-slate-950 text-white">
+        <p id="lightbox-caption" class="text-sm font-semibold truncate"></p>
+        <button onclick="closeModal('lightbox-modal')" class="p-1.5 rounded-lg hover:bg-slate-800">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="bg-black flex items-center justify-center max-h-[75vh]">
+        <img id="lightbox-img" src="" alt="Gallery preview" class="max-h-[75vh] w-auto object-contain" />
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 5: ADMIN LOGIN GATE                                             -->
+  <!-- ===================================================================== -->
+  <div id="admin-login-modal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm p-4 flex items-center justify-center">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-slate-200">
+      <div class="flex items-center justify-between mb-6">
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-indigo-950 text-emerald-400 flex items-center justify-center">
+            <i data-lucide="shield-check" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-lg text-indigo-950">Admin Dashboard</h3>
+            <p class="text-xs text-slate-500">Lanka Samaj Karmi Society CMS</p>
+          </div>
+        </div>
+        <button onclick="closeModal('admin-login-modal')" class="p-2 rounded-xl hover:bg-slate-100 text-slate-500">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Admin Access Password</label>
+          <input type="password" id="admin-password-input" placeholder="Enter password (admin123)" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-600 text-sm" />
+          <p class="text-[11px] text-slate-500 mt-1.5">Demo Password: <code class="bg-slate-100 px-1.5 py-0.5 rounded font-bold text-indigo-900">admin123</code></p>
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl bg-indigo-950 hover:bg-indigo-900 text-white font-bold text-sm transition">
+          Unlock Admin Dashboard
+        </button>
+        <button type="button" onclick="instantDemoAdminLogin()" class="w-full py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-semibold text-xs transition">
+          ⚡ Instant 1-Click Demo Login
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- FULL-SCREEN OVERLAY: ADMIN DASHBOARD CMS                              -->
+  <!-- ===================================================================== -->
+  <div id="admin-dashboard-overlay" class="hidden fixed inset-0 z-50 bg-slate-100 flex flex-col">
+    <!-- Top Admin Bar -->
+    <div class="bg-indigo-950 text-white px-4 sm:px-6 py-3.5 flex items-center justify-between border-b border-indigo-900 shrink-0">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-emerald-600 flex items-center justify-center">
+          <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h2 class="font-display font-bold text-sm sm:text-base">LANKA SAMAJ KARMI SOCIETY — Admin CMS</h2>
+          <span class="text-[11px] text-emerald-300">Live Member Count: <strong id="admin-header-member-count">1,288</strong></span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button onclick="resetDemoData()" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-rose-600/80 text-xs font-medium transition" title="Restore initial sample data">
+          Reset Demo Data
+        </button>
+        <button onclick="closeAdminPortal()" class="px-4 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold flex items-center gap-1.5 transition">
+          <i data-lucide="external-link" class="w-4 h-4"></i>
+          <span>Back to Website</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Admin Body Layout -->
+    <div class="flex-1 flex flex-col md:flex-row overflow-hidden">
+      <!-- Sidebar Tabs -->
+      <aside class="bg-white border-b md:border-b-0 md:border-r border-slate-200 md:w-64 shrink-0 overflow-x-auto md:overflow-y-auto">
+        <nav class="flex md:flex-col p-2 sm:p-3 gap-1.5 min-w-max md:min-w-0">
+          <button onclick="switchAdminTab('members')" id="tab-btn-members" class="admin-tab-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-950 text-white">
+            <i data-lucide="users" class="w-4 h-4 text-emerald-400"></i>
+            <span>Members & Add Member</span>
+          </button>
+          <button onclick="switchAdminTab('documents')" id="tab-btn-documents" class="admin-tab-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100">
+            <i data-lucide="file-check-2" class="w-4 h-4 text-emerald-600"></i>
+            <span>Uploaded Documents</span>
+          </button>
+          <button onclick="switchAdminTab('programs')" id="tab-btn-programs" class="admin-tab-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100">
+            <i data-lucide="calendar-heart" class="w-4 h-4 text-emerald-600"></i>
+            <span>Recent Programs</span>
+          </button>
+          <button onclick="switchAdminTab('cms')" id="tab-btn-cms" class="admin-tab-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100">
+            <i data-lucide="edit-3" class="w-4 h-4 text-emerald-600"></i>
+            <span>NGO Details & Notices</span>
+          </button>
+          <button onclick="switchAdminTab('media')" id="tab-btn-media" class="admin-tab-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100">
+            <i data-lucide="image-plus" class="w-4 h-4 text-emerald-600"></i>
+            <span>Leaders, Gallery & Scanner</span>
+          </button>
+          <button onclick="switchAdminTab('requests')" id="tab-btn-requests" class="admin-tab-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100">
+            <i data-lucide="inbox" class="w-4 h-4 text-emerald-600"></i>
+            <span>Volunteer & MoU Inbox</span>
+          </button>
+        </nav>
+      </aside>
+
+      <!-- Admin Content Area -->
+      <div class="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8 space-y-6">
+
+        <!-- TAB 1: MEMBERS & ADD MEMBER -->
+        <section id="admin-tab-members" class="admin-tab-panel space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h3 class="font-display text-2xl font-extrabold text-indigo-950">Check Member Details</h3>
+              <p class="text-xs sm:text-sm text-slate-500">Public counter starts from <strong>1,287</strong> + verified members below.</p>
+            </div>
+            <button onclick="toggleAddMemberForm()" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold flex items-center gap-2 shadow-sm">
+              <i data-lucide="user-plus" class="w-4 h-4"></i>
+              <span>+ Add Member Manually</span>
+            </button>
+          </div>
+
+          <!-- Inline Add Member Form -->
+          <div id="admin-add-member-box" class="hidden bg-white rounded-2xl p-6 border border-emerald-200 shadow-sm">
+            <h4 class="font-display font-bold text-base text-indigo-950 mb-4">Add New Verified Member (Increments 1287+ Counter)</h4>
+            <form onsubmit="handleAdminAddMember(event)" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              <input type="text" id="adm-mem-name" required placeholder="Member Full Name *" class="px-3.5 py-2 rounded-xl border border-slate-300 text-sm" />
+              <input type="text" id="adm-mem-father" required placeholder="Father's Name *" class="px-3.5 py-2 rounded-xl border border-slate-300 text-sm" />
+              <input type="text" id="adm-mem-mother" required placeholder="Mother's Name *" class="px-3.5 py-2 rounded-xl border border-slate-300 text-sm" />
+              <input type="tel" id="adm-mem-phone" required placeholder="Contact Number *" class="px-3.5 py-2 rounded-xl border border-slate-300 text-sm" />
+              <input type="email" id="adm-mem-email" required placeholder="Email ID *" class="px-3.5 py-2 rounded-xl border border-slate-300 text-sm" />
+              <input type="text" id="adm-mem-aadhaar" required placeholder="Aadhaar Number *" class="px-3.5 py-2 rounded-xl border border-slate-300 text-sm" />
+              <div>
+                <label class="block text-[11px] font-bold text-slate-600 mb-1">Member Photo (Optional)</label>
+                <input type="file" id="adm-mem-photo" accept="image/*" class="text-xs w-full" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-slate-600 mb-1">Aadhaar Photo (Optional)</label>
+                <input type="file" id="adm-mem-aadhaar-photo" accept="image/*" class="text-xs w-full" />
+              </div>
+              <div class="flex items-end gap-2">
+                <button type="submit" class="w-full py-2.5 rounded-xl bg-indigo-950 hover:bg-indigo-900 text-white font-bold text-sm">Save & Approve Member</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Members Table -->
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-sm">
+                <thead>
+                  <tr class="bg-slate-50 border-b border-slate-200 text-xs uppercase text-slate-500">
+                    <th class="py-3.5 px-4">Member</th>
+                    <th class="py-3.5 px-4">Parents (Father / Mother)</th>
+                    <th class="py-3.5 px-4">Contact & Email</th>
+                    <th class="py-3.5 px-4">Aadhaar & UTR</th>
+                    <th class="py-3.5 px-4">Status</th>
+                    <th class="py-3.5 px-4 text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-members-tbody" class="divide-y divide-slate-100">
+                  <!-- Rendered dynamically -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 2: CHECK UPLOADED DOCUMENTS -->
+        <section id="admin-tab-documents" class="admin-tab-panel hidden space-y-6">
+          <div>
+            <h3 class="font-display text-2xl font-extrabold text-indigo-950">Check Uploaded Documents</h3>
+            <p class="text-xs sm:text-sm text-slate-500">Inspect applicant photographs, Aadhaar Card uploads, and UTR payment details before approving membership.</p>
+          </div>
+          <div id="admin-documents-grid" class="grid md:grid-cols-2 gap-6">
+            <!-- Rendered dynamically -->
+          </div>
+        </section>
+
+        <!-- TAB 3: CHECK RECENT PROGRAMS -->
+        <section id="admin-tab-programs" class="admin-tab-panel hidden space-y-6">
+          <div>
+            <h3 class="font-display text-2xl font-extrabold text-indigo-950">Check & Manage Recent Programs</h3>
+            <p class="text-xs sm:text-sm text-slate-500">Add new social welfare events or review past programs displayed on the homepage.</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+            <h4 class="font-display font-bold text-base text-indigo-950 mb-4">Add New Program Report</h4>
+            <form onsubmit="handleAddProgram(event)" class="grid sm:grid-cols-3 gap-4">
+              <input type="text" id="prog-title" required placeholder="Program Title (e.g., Free Eye Checkup Camp) *" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+              <input type="text" id="prog-date" required placeholder="Date (e.g., 18 Nov 2026) *" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+              <input type="text" id="prog-location" required placeholder="Location (e.g., Ward No. 2, Lanka) *" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+              <textarea id="prog-desc" rows="2" required placeholder="Brief summary of beneficiaries and activities *" class="sm:col-span-2 px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm"></textarea>
+              <button type="submit" class="py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm self-end">
+                Publish Program
+              </button>
+            </form>
+          </div>
+
+          <div id="admin-programs-list" class="grid md:grid-cols-2 gap-4">
+            <!-- Rendered dynamically -->
+          </div>
+        </section>
+
+        <!-- TAB 4: EDIT NGO DETAILS & NOTICE / ANNOUNCEMENT BOARDS -->
+        <section id="admin-tab-cms" class="admin-tab-panel hidden space-y-8">
+          <!-- Edit NGO Details -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-4">
+            <div class="flex items-center justify-between">
+              <div>
+                <h3 class="font-display text-xl font-extrabold text-indigo-950">Edit Dedicated "NGO Details" Text</h3>
+                <p class="text-xs text-slate-500">Changes saved here immediately update the main NGO Details section on the public website.</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Live Sync</span>
+            </div>
+            <textarea id="admin-ngo-details-textarea" rows="6" class="w-full p-4 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 text-sm leading-relaxed"></textarea>
+            <div class="flex justify-end">
+              <button onclick="saveNgoDetails()" class="px-5 py-2.5 rounded-xl bg-indigo-950 hover:bg-indigo-900 text-white font-bold text-sm flex items-center gap-2">
+                <i data-lucide="save" class="w-4 h-4 text-emerald-400"></i>
+                <span>Save NGO Details</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Post to Notice Board & Announcement Board -->
+          <div class="grid lg:grid-cols-2 gap-6">
+            <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-4">
+              <h3 class="font-display text-lg font-extrabold text-indigo-950">Publish Notice or Announcement</h3>
+              <form onsubmit="handleAddBoardPost(event)" class="space-y-3">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Select Target Board</label>
+                  <select id="post-board-type" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <option value="notice">Official Notice Board</option>
+                    <option value="announcement">Public Announcement Board</option>
+                  </select>
+                </div>
+                <input type="text" id="post-title" required placeholder="Headline / Subject *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+                <input type="text" id="post-date" required placeholder="Date (e.g., 05 Dec 2026) *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+                <textarea id="post-body" rows="3" required placeholder="Detailed message *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm"></textarea>
+                <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm">
+                  Publish to Website
+                </button>
+              </form>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-4">
+              <h3 class="font-display text-lg font-extrabold text-indigo-950">Manage Active Notices & Announcements</h3>
+              <div id="admin-posts-list" class="space-y-2.5 max-h-80 overflow-y-auto">
+                <!-- Rendered dynamically -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 5: LEADERS, GALLERY & PAYMENT SCANNER UPLOADS -->
+        <section id="admin-tab-media" class="admin-tab-panel hidden space-y-8">
+          <!-- Payment QR Scanner Uploader -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+            <h3 class="font-display text-xl font-extrabold text-indigo-950 mb-1">Upload Membership Payment QR Scanner</h3>
+            <p class="text-xs text-slate-500 mb-4">This QR scanner image is shown inside the public "Join Us" membership form.</p>
+            <div class="flex flex-col sm:flex-row items-center gap-6">
+              <div class="w-36 h-36 rounded-2xl border border-slate-200 p-2 bg-slate-50 flex items-center justify-center overflow-hidden shrink-0">
+                <img id="admin-scanner-preview" src="" alt="Current Scanner" class="w-full h-full object-contain" />
+              </div>
+              <div class="space-y-3 flex-1">
+                <input type="file" id="admin-scanner-file" accept="image/*" onchange="handleScannerUpload(event)" class="text-xs text-slate-600 file:mr-3 file:py-2.5 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-indigo-950 file:text-white hover:file:bg-indigo-900 cursor-pointer" />
+                <p class="text-xs text-slate-500">Select any UPI QR code image (JPG/PNG). It updates immediately on the public registration modal.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Leadership Manager (President, Secretary & Committee) -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-5">
+            <div>
+              <h3 class="font-display text-xl font-extrabold text-indigo-950">Manage President, Secretary & Leadership Photos</h3>
+              <p class="text-xs text-slate-500">Add or update executive office bearers and upload their profile photos.</p>
+            </div>
+            <form onsubmit="handleAddLeader(event)" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+              <input type="text" id="ldr-name" required placeholder="Full Name *" class="px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+              <input type="text" id="ldr-role" required placeholder="Designation (e.g., President) *" class="px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+              <input type="text" id="ldr-bio" required placeholder="Short Bio / Contact *" class="px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+              <div class="flex flex-col gap-2">
+                <input type="file" id="ldr-photo" accept="image/*" class="text-xs" />
+                <button type="submit" class="py-2 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs">
+                  Add / Publish Leader
+                </button>
+              </div>
+            </form>
+            <div id="admin-leaders-list" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              <!-- Rendered dynamically -->
+            </div>
+          </div>
+
+          <!-- Photo Gallery Uploader -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-5">
+            <div>
+              <h3 class="font-display text-xl font-extrabold text-indigo-950">Photo Gallery Uploader</h3>
+              <p class="text-xs text-slate-500">Upload event photographs directly to the public website gallery.</p>
+            </div>
+            <form onsubmit="handleGalleryUpload(event)" class="flex flex-col sm:flex-row gap-3 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+              <input type="file" id="gal-file" accept="image/*" required class="text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:bg-indigo-950 file:text-white file:font-semibold" />
+              <input type="text" id="gal-caption" required placeholder="Photo Caption (e.g., Blankets Distribution Drive in Lanka) *" class="flex-1 px-3.5 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+              <button type="submit" class="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shrink-0">
+                Upload Photo
+              </button>
+            </form>
+            <div id="admin-gallery-list" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+              <!-- Rendered dynamically -->
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 6: VOLUNTEER & MoU REQUESTS INBOX -->
+        <section id="admin-tab-requests" class="admin-tab-panel hidden space-y-6">
+          <div class="grid lg:grid-cols-2 gap-6">
+            <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-4">
+              <h3 class="font-display text-lg font-extrabold text-indigo-950 flex items-center gap-2">
+                <i data-lucide="hand-heart" class="w-5 h-5 text-emerald-600"></i>
+                <span>Volunteer Applications</span>
+              </h3>
+              <div id="admin-volunteers-list" class="space-y-3">
+                <!-- Rendered dynamically -->
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-4">
+              <h3 class="font-display text-lg font-extrabold text-indigo-950 flex items-center gap-2">
+                <i data-lucide="file-signature" class="w-5 h-5 text-indigo-600"></i>
+                <span>Institutional MoU Requests</span>
+              </h3>
+              <div id="admin-mous-list" class="space-y-3">
+                <!-- Rendered dynamically -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION LOGIC, DEFAULT ASSETS & LOCALSTORAGE STATE                -->
+  <!-- ===================================================================== -->
+  <script>
+    const STORAGE_KEY = 'lanka_samaj_karmi_society_v1';
+    const BASE_MEMBER_COUNT = 1287;
+
+    // Clean inline SVG generator for default avatars, QR scanner & gallery placeholders
+    function svgToDataUrl(svgString) {
+      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgString.trim());
+    }
+
+    const DEFAULT_QR_SVG = svgToDataUrl(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+        <rect width="200" height="200" fill="#ffffff"/>
+        <rect x="12" y="12" width="176" height="176" rx="12" fill="none" stroke="#059669" stroke-width="4"/>
+        <rect x="26" y="26" width="44" height="44" fill="none" stroke="#1e1b4b" stroke-width="6"/>
+        <rect x="38" y="38" width="20" height="20" fill="#1e1b4b"/>
+        <rect x="130" y="26" width="44" height="44" fill="none" stroke="#1e1b4b" stroke-width="6"/>
+        <rect x="142" y="38" width="20" height="20" fill="#1e1b4b"/>
+        <rect x="26" y="130" width="44" height="44" fill="none" stroke="#1e1b4b" stroke-width="6"/>
+        <rect x="38" y="142" width="20" height="20" fill="#1e1b4b"/>
+        <path d="M84 30h12v12H84zm20 14h12v12h-12zM84 62h24v12H84zM30 88h24v12H30zm36 0h12v24H66zm24 12h24v12H90zm36-12h36v12h-36zm-36 36h12v36H90zm24 12h24v12h-24zm36-12h12v24h-12zm-24 36h36v12h-36z" fill="#1e1b4b"/>
+        <rect x="68" y="86" width="64" height="26" rx="6" fill="#059669"/>
+        <text x="100" y="103" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">UPI SCAN</text>
+      </svg>
+    `);
+
+    function makeAvatarSvg(initials, bgHex) {
+      return svgToDataUrl(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+          <rect width="200" height="200" fill="${bgHex}"/>
+          <circle cx="100" cy="76" r="34" fill="#ffffff" fill-opacity="0.25"/>
+          <path d="M40 185c0-33 27-55 60-55s60 22 60 55" fill="#ffffff" fill-opacity="0.25"/>
+          <text x="100" y="114" font-family="sans-serif" font-size="48" font-weight="bold" fill="#ffffff" text-anchor="middle">${initials}</text>
+        </svg>
+      `);
+    }
+
+    function makeAadhaarMockSvg(name, num) {
+      return svgToDataUrl(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+          <rect width="320" height="200" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+          <rect x="0" y="0" width="320" height="26" rx="6" fill="#f97316"/>
+          <rect x="0" y="26" width="320" height="14" fill="#16a34a"/>
+          <text x="160" y="18" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">GOVERNMENT OF INDIA • IDENTITY VERIFIED</text>
+          <rect x="22" y="56" width="64" height="76" rx="8" fill="#e2e8f0"/>
+          <circle cx="54" cy="82" r="14" fill="#94a3b8"/>
+          <path d="M32 122c0-12 10-20 22-20s22 8 22 20" fill="#94a3b8"/>
+          <text x="104" y="76" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">${name}</text>
+          <text x="104" y="98" font-family="sans-serif" font-size="11" fill="#64748b">Lanka, Hojai, Assam - 782446</text>
+          <text x="160" y="172" font-family="monospace" font-size="18" font-weight="bold" fill="#0f172a" text-anchor="middle">${num}</text>
+        </svg>
+      `);
+    }
+
+    function makeGallerySvg(title, subtitle, c1, c2) {
+      return svgToDataUrl(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="${c1}"/>
+              <stop offset="100%" stop-color="${c2}"/>
+            </linearGradient>
+          </defs>
+          <rect width="600" height="400" fill="url(#g)"/>
+          <circle cx="500" cy="90" r="110" fill="#ffffff" fill-opacity="0.08"/>
+          <circle cx="110" cy="330" r="140" fill="#ffffff" fill-opacity="0.08"/>
+          <text x="300" y="185" font-family="sans-serif" font-size="26" font-weight="bold" fill="#ffffff" text-anchor="middle">${title}</text>
+          <text x="300" y="222" font-family="sans-serif" font-size="15" fill="#d1fae5" text-anchor="middle">${subtitle}</text>
+          <text x="300" y="360" font-family="sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.75" text-anchor="middle">LANKA SAMAJ KARMI SOCIETY • LANKA, ASSAM</text>
+        </svg>
+      `);
+    }
+
+    // Initial Seed State
+    const DEFAULT_STATE = {
+      ngoDetails: `LANKA SAMAJ KARMI SOCIETY, headquartered at Goshai Colony Road, Ward No. 2, Lanka, Assam (PIN: 782446), is a dedicated non-governmental social welfare organization committed to grassroots community upliftment.\n\nCore Objectives & Focus Areas:\n• Rural & Urban Healthcare Outreach: Organizing free medical checkups, blood donation drives, and maternal health awareness camps across Lanka and Hojai district.\n• Education & Youth Empowerment: Providing study materials, career mentorship, and digital literacy support to underprivileged students.\n• Disaster & Flood Relief: Rapid emergency food, shelter, and rehabilitation assistance during Assam monsoon floods.\n• Women's Self-Reliance & Skill Development: Forming Self-Help Groups (SHGs) and vocational training workshops for sustainable livelihoods.`,
+      paymentScanner: DEFAULT_QR_SVG,
+      leaders: [
+        {
+          id: 'ldr-1',
+          name: 'Sri Rajib Kumar Das',
+          role: 'President',
+          bio: 'Leading community welfare and institutional partnerships across Lanka, Assam.',
+          photo: makeAvatarSvg('RD', '#1e1b4b')
+        },
+        {
+          id: 'ldr-2',
+          name: 'Sri Pranab Jyoti Bora',
+          role: 'General Secretary',
+          bio: 'Coordinating membership drives, field relief operations, and public administration.',
+          photo: makeAvatarSvg('PB', '#059669')
+        },
+        {
+          id: 'ldr-3',
+          name: 'Smt. Ananya Devi',
+          role: 'Treasurer & Women Wing Head',
+          bio: 'Overseeing transparent financial governance and women self-help initiatives.',
+          photo: makeAvatarSvg('AD', '#4338ca')
+        }
+      ],
+      posts: [
+        {
+          id: 'post-1',
+          type: 'notice',
+          title: 'Annual General Body Meeting & Membership Verification Notice',
+          date: '02 Dec 2026',
+          body: 'All executive members and newly registered applicants are requested to attend the general meeting at Ward No. 2 Office, Goshai Colony Road, Lanka at 11:00 AM.'
+        },
+        {
+          id: 'post-2',
+          type: 'notice',
+          title: 'Mandatory Aadhaar & Photo Verification for New ID Cards',
+          date: '25 Nov 2026',
+          body: 'Applicants joining online must upload a clear passport photo, Aadhaar photo, and UPI transaction reference for official Society ID issuance.'
+        },
+        {
+          id: 'post-3',
+          type: 'announcement',
+          title: 'Winter Blanket & Warm Clothes Distribution Drive 2026',
+          date: '12 Dec 2026',
+          body: 'Lanka Samaj Karmi Society will distribute 500+ winter blankets to elderly and needy families across Ward No. 2 and adjoining villages. Volunteers welcome!'
+        },
+        {
+          id: 'post-4',
+          type: 'announcement',
+          title: 'Free Multi-Specialty Health & Eye Screening Camp',
+          date: '20 Dec 2026',
+          body: 'In collaboration with local physicians, a free health checkup and medicine distribution camp will be held at Lanka Community Hall.'
+        }
+      ],
+      programs: [
+        {
+          id: 'prog-1',
+          title: 'Free Health & Eye Checkup Camp',
+          date: '15 Nov 2026',
+          location: 'Goshai Colony Road, Ward No. 2, Lanka',
+          description: 'Over 340 local residents received free medical consultations, blood sugar screening, and essential medicines.'
+        },
+        {
+          id: 'prog-2',
+          title: 'Student Notebook & Scholarship Distribution',
+          date: '04 Oct 2026',
+          location: 'Lanka Town High School Auditorium',
+          description: 'Distributed school bags, textbooks, and merit scholarships to 180 meritorious students from economically weaker families.'
+        },
+        {
+          id: 'prog-3',
+          title: 'Clean Lanka & Green Ward Plantation Drive',
+          date: '19 Sep 2026',
+          location: 'Ward No. 2 & Lanka Station Road',
+          description: 'Planted 450+ native saplings with active participation from youth volunteers and local senior citizens.'
+        }
+      ],
+      gallery: [
+        {
+          id: 'gal-1',
+          caption: 'Free Medical & Health Screening Camp at Ward No. 2, Lanka',
+          image: makeGallerySvg('Community Health Camp', '340+ Beneficiaries Served in Lanka', '#065f46', '#1e1b4b')
+        },
+        {
+          id: 'gal-2',
+          caption: 'Educational Kit & Scholarship Distribution for Students',
+          image: makeGallerySvg('Youth Education Drive', 'Supporting Meritorious Students of Assam', '#1e1b4b', '#4338ca')
+        },
+        {
+          id: 'gal-3',
+          caption: 'Flood Relief & Essential Ration Kit Distribution',
+          image: makeGallerySvg('Assam Relief Outreach', 'Rapid Community Support by Volunteers', '#047857', '#064e3b')
+        }
+      ],
+      members: [
+        {
+          id: 'MEM-1288',
+          name: 'Bikramjit Sharma',
+          fatherName: 'Late Harish Chandra Sharma',
+          motherName: 'Smt. Minati Sharma',
+          phone: '+91 98540 11223',
+          email: 'bikram.lanka@example.com',
+          aadhaarNumber: '4829 7710 3921',
+          utr: 'UPI6092837461',
+          photo: makeAvatarSvg('BS', '#047857'),
+          aadhaarPhoto: makeAadhaarMockSvg('Bikramjit Sharma', '4829 7710 3921'),
+          status: 'Approved',
+          joinedAt: '20 Nov 2026'
+        },
+        {
+          id: 'MEM-PEND-1',
+          name: 'Priyanka Kalita',
+          fatherName: 'Sri Nagen Kalita',
+          motherName: 'Smt. Rupali Kalita',
+          phone: '+91 70024 88910',
+          email: 'priyanka.k@example.com',
+          aadhaarNumber: '6194 2038 5510',
+          utr: 'UPI6099123488',
+          photo: makeAvatarSvg('PK', '#4f46e5'),
+          aadhaarPhoto: makeAadhaarMockSvg('Priyanka Kalita', '6194 2038 5510'),
+          status: 'Pending',
+          joinedAt: '04 Dec 2026'
+        }
+      ],
+      volunteers: [
+        {
+          id: 'vol-1',
+          name: 'Rohan Gogoi',
+          phone: '+91 86381 44512',
+          email: 'rohan.gogoi@example.com',
+          address: 'Ward No. 2, Lanka, Assam',
+          area: 'Disaster & Flood Relief Response',
+          date: '01 Dec 2026'
+        }
+      ],
+      mous: [
+        {
+          id: 'mou-1',
+          orgName: 'Hojai Rural Skill Development Trust',
+          repName: 'Dr. S. K. Barthakur',
+          phone: '+91 94350 77812',
+          email: 'director@hrsdtrust.org',
+          details: 'Joint vocational computer and tailoring training center for youth in Lanka.',
+          date: '28 Nov 2026'
+        }
+      ]
+    };
+
+    let appState = loadState();
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(DEFAULT_STATE));
+          return JSON.parse(JSON.stringify(DEFAULT_STATE));
+        }
+        return JSON.parse(raw);
+      } catch (e) {
+        return JSON.parse(JSON.stringify(DEFAULT_STATE));
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (e) {
+        showToast('Storage quota reached. Try using smaller image files.', 'error');
+      }
+      renderAll();
+    }
+
+    function resetDemoData() {
+      localStorage.removeItem(STORAGE_KEY);
+      appState = loadState();
+      renderAll();
+      showToast('Demo data restored to defaults.');
+    }
+
+    // Read image input as Base64 Data URL
+    function readImageFile(fileInput) {
+      return new Promise((resolve) => {
+        if (!fileInput || !fileInput.files || !fileInput.files[0]) {
+          resolve(null);
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = (e) => resolve(e.target.result);
+        reader.onerror = () => resolve(null);
+        reader.readAsDataURL(fileInput.files[0]);
+      });
+    }
+
+    // Toast notification helper
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const bg = type === 'error' ? 'bg-rose-600' : 'bg-indigo-950 border border-emerald-500/40';
+      el.className = `${bg} text-white px-4 py-3 rounded-xl shadow-xl text-xs sm:text-sm font-semibold flex items-center gap-2 pointer-events-auto transition-all`;
+      el.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400"></span><span>${escapeHtml(message)}</span>`;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        setTimeout(() => el.remove(), 300);
+      }, 3500);
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // =========================================================================
+    // RENDER ALL SECTIONS (PUBLIC + ADMIN)
+    // =========================================================================
+    function renderAll() {
+      // 1. Live Member Counter (Starts from 1287 onwards + approved members)
+      const approvedCount = appState.members.filter(m => m.status === 'Approved').length;
+      const totalMembers = BASE_MEMBER_COUNT + approvedCount;
+      document.getElementById('live-member-counter').textContent = totalMembers.toLocaleString('en-IN');
+      document.getElementById('next-member-number').textContent = totalMembers + 1;
+      document.getElementById('admin-header-member-count').textContent = totalMembers.toLocaleString('en-IN');
+
+      // 2. NGO Details Text
+      document.getElementById('ngo-details-content').textContent = appState.ngoDetails;
+      const adminTextarea = document.getElementById('admin-ngo-details-textarea');
+      if (adminTextarea && document.activeElement !== adminTextarea) {
+        adminTextarea.value = appState.ngoDetails;
+      }
+
+      // 3. Payment QR Scanner Image (Public Join Modal + Admin Preview)
+      document.getElementById('public-payment-scanner-img').src = appState.paymentScanner || DEFAULT_QR_SVG;
+      document.getElementById('admin-scanner-preview').src = appState.paymentScanner || DEFAULT_QR_SVG;
+
+      // 4. Leadership Cards
+      const ldrGrid = document.getElementById('leadership-grid');
+      ldrGrid.innerHTML = appState.leaders.map(ldr => `
+        <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col items-center text-center">
+          <div class="w-24 h-24 rounded-2xl overflow-hidden border-4 border-emerald-50 shadow-md mb-4">
+            <img src="${ldr.photo}" alt="${escapeHtml(ldr.name)}" class="w-full h-full object-cover" />
+          </div>
+          <span class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-800 text-xs font-bold uppercase tracking-wider mb-2">
+            ${escapeHtml(ldr.role)}
+          </span>
+          <h3 class="font-display font-bold text-lg text-indigo-950">${escapeHtml(ldr.name)}</h3>
+          <p class="text-slate-600 text-xs sm:text-sm mt-2 leading-relaxed">${escapeHtml(ldr.bio)}</p>
+        </div>
+      `).join('');
+
+      // 5. Notice Board & Announcement Board
+      const notices = appState.posts.filter(p => p.type === 'notice');
+      const announcements = appState.posts.filter(p => p.type === 'announcement');
+
+      document.getElementById('notice-board-list').innerHTML = notices.length
+        ? notices.map(n => `
+          <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-indigo-100 text-indigo-800">Official Notice</span>
+              <span class="text-xs text-slate-400 font-medium">${escapeHtml(n.date)}</span>
+            </div>
+            <h4 class="font-display font-bold text-sm sm:text-base text-indigo-950">${escapeHtml(n.title)}</h4>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">${escapeHtml(n.body)}</p>
+          </div>
+        `).join('')
+        : '<p class="text-sm text-slate-400 text-center py-8">No official notices published yet.</p>';
+
+      document.getElementById('announcement-board-list').innerHTML = announcements.length
+        ? announcements.map(a => `
+          <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Announcement</span>
+              <span class="text-xs text-slate-400 font-medium">${escapeHtml(a.date)}</span>
+            </div>
+            <h4 class="font-display font-bold text-sm sm:text-base text-indigo-950">${escapeHtml(a.title)}</h4>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">${escapeHtml(a.body)}</p>
+          </div>
+        `).join('')
+        : '<p class="text-sm text-slate-400 text-center py-8">No announcements published yet.</p>';
+
+      // 6. Recent Programs
+      document.getElementById('recent-programs-grid').innerHTML = appState.programs.map(prog => `
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-emerald-700 font-semibold mb-3">
+              <span class="inline-flex items-center gap-1 bg-emerald-50 px-2.5 py-1 rounded-full">
+                <i data-lucide="calendar" class="w-3.5 h-3.5"></i> ${escapeHtml(prog.date)}
+              </span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-indigo-950 mb-2">${escapeHtml(prog.title)}</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">${escapeHtml(prog.description)}</p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center gap-1.5 text-xs text-slate-500">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-indigo-600 shrink-0"></i>
+            <span>${escapeHtml(prog.location)}</span>
+          </div>
+        </div>
+      `).join('');
+
+      // 7. Photo Gallery
+      document.getElementById('photo-gallery-grid').innerHTML = appState.gallery.map(item => `
+        <div onclick="openLightbox('${item.id}')" class="group relative rounded-3xl overflow-hidden border border-slate-200 shadow-sm cursor-pointer bg-slate-100 aspect-[4/3]">
+          <img src="${item.image}" alt="${escapeHtml(item.caption)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-t from-indigo-950/90 via-indigo-950/20 to-transparent flex items-end p-5">
+            <p class="text-white text-xs sm:text-sm font-semibold leading-snug">${escapeHtml(item.caption)}</p>
+          </div>
+        </div>
+      `).join('');
+
+      // 8. Admin Renders
+      renderAdminViews();
+      lucide.createIcons();
+    }
+
+    function renderAdminViews() {
+      // Admin Members Table
+      const tbody = document.getElementById('admin-members-tbody');
+      tbody.innerHTML = appState.members.map(m => {
+        const isApproved = m.status === 'Approved';
+        return `
+          <tr class="hover:bg-slate-50/80">
+            <td class="py-3.5 px-4">
+              <div class="flex items-center gap-3">
+                <img src="${m.photo}" alt="${escapeHtml(m.name)}" class="w-10 h-10 rounded-xl object-cover border border-slate-200 shrink-0" />
+                <div>
+                  <div class="font-bold text-indigo-950">${escapeHtml(m.name)}</div>
+                  <div class="text-[11px] text-slate-400">Joined: ${escapeHtml(m.joinedAt)}</div>
+                </div>
+              </div>
+            </td>
+            <td class="py-3.5 px-4 text-xs">
+              <div><strong>F:</strong> ${escapeHtml(m.fatherName)}</div>
+              <div><strong>M:</strong> ${escapeHtml(m.motherName)}</div>
+            </td>
+            <td class="py-3.5 px-4 text-xs">
+              <div class="font-medium">${escapeHtml(m.phone)}</div>
+              <div class="text-slate-500">${escapeHtml(m.email)}</div>
+            </td>
+            <td class="py-3.5 px-4 text-xs">
+              <div class="font-mono font-semibold">${escapeHtml(m.aadhaarNumber)}</div>
+              <div class="text-emerald-700">UTR: ${escapeHtml(m.utr || 'Offline/Admin')}</div>
+            </td>
+            <td class="py-3.5 px-4">
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold ${isApproved ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}">
+                ${escapeHtml(m.status)}
+              </span>
+            </td>
+            <td class="py-3.5 px-4 text-right space-x-1.5 whitespace-nowrap">
+              ${!isApproved ? `<button onclick="approveMember('${m.id}')" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">Approve</button>` : ''}
+              <button onclick="switchAdminTab('documents')" class="px-2.5 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-800 text-xs font-semibold">Docs</button>
+              <button onclick="deleteMember('${m.id}')" class="px-2.5 py-1 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-semibold">Delete</button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      // Admin Uploaded Documents Inspection Cards
+      document.getElementById('admin-documents-grid').innerHTML = appState.members.map(m => `
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-4">
+          <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+            <div>
+              <h4 class="font-display font-bold text-base text-indigo-950">${escapeHtml(m.name)}</h4>
+              <p class="text-xs text-slate-500">Aadhaar: <strong>${escapeHtml(m.aadhaarNumber)}</strong> • UTR: <strong>${escapeHtml(m.utr || 'Admin Entry')}</strong></p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full text-xs font-bold ${m.status === 'Approved' ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}">
+              ${escapeHtml(m.status)}
+            </span>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <span class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Applicant Photo</span>
+              <div class="h-36 rounded-xl border border-slate-200 overflow-hidden bg-slate-50">
+                <img src="${m.photo}" alt="Applicant" class="w-full h-full object-cover" />
+              </div>
+            </div>
+            <div>
+              <span class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Aadhaar Card Document</span>
+              <div class="h-36 rounded-xl border border-slate-200 overflow-hidden bg-slate-50">
+                <img src="${m.aadhaarPhoto}" alt="Aadhaar Document" class="w-full h-full object-cover" />
+              </div>
+            </div>
+          </div>
+          <div class="flex items-center justify-between pt-2">
+            <span class="text-xs text-slate-500">Parents: ${escapeHtml(m.fatherName)} & ${escapeHtml(m.motherName)}</span>
+            ${m.status !== 'Approved'
+              ? `<button onclick="approveMember('${m.id}')" class="px-4 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">Verify & Approve Member</button>`
+              : `<span class="text-xs font-bold text-emerald-700">✓ Documents Verified</span>`
+            }
+          </div>
+        </div>
+      `).join('');
+
+      // Admin Programs List
+      document.getElementById('admin-programs-list').innerHTML = appState.programs.map(p => `
+        <div class="bg-white p-4 rounded-2xl border border-slate-200 flex items-start justify-between gap-3">
+          <div>
+            <span class="text-[11px] font-bold text-emerald-700">${escapeHtml(p.date)} • ${escapeHtml(p.location)}</span>
+            <h5 class="font-display font-bold text-indigo-950 text-sm mt-0.5">${escapeHtml(p.title)}</h5>
+            <p class="text-xs text-slate-600 mt-1">${escapeHtml(p.description)}</p>
+          </div>
+          <button onclick="deleteProgram('${p.id}')" class="p-2 rounded-lg text-rose-600 hover:bg-rose-50 shrink-0" title="Delete Program">
+            <i data-lucide="trash-2" class="w-4 h-4"></i>
+          </button>
+        </div>
+      `).join('');
+
+      // Admin Notices & Announcements List
+      document.getElementById('admin-posts-list').innerHTML = appState.posts.map(post => `
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-start justify-between gap-2">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded ${post.type === 'notice' ? 'bg-indigo-100 text-indigo-800' : 'bg-emerald-100 text-emerald-800'}">
+              ${post.type}
+            </span>
+            <span class="text-[11px] text-slate-400 ml-1.5">${escapeHtml(post.date)}</span>
+            <h5 class="font-bold text-xs text-indigo-950 mt-1">${escapeHtml(post.title)}</h5>
+          </div>
+          <button onclick="deletePost('${post.id}')" class="p-1.5 text-rose-600 hover:bg-rose-100 rounded-lg shrink-0">
+            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      `).join('');
+
+      // Admin Leaders List
+      document.getElementById('admin-leaders-list').innerHTML = appState.leaders.map(ldr => `
+        <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <img src="${ldr.photo}" class="w-12 h-12 rounded-xl object-cover border border-slate-200" />
+            <div>
+              <div class="text-xs font-bold text-emerald-700">${escapeHtml(ldr.role)}</div>
+              <div class="font-bold text-sm text-indigo-950">${escapeHtml(ldr.name)}</div>
+            </div>
+          </div>
+          <button onclick="deleteLeader('${ldr.id}')" class="p-1.5 text-rose-600 hover:bg-rose-100 rounded-lg">
+            <i data-lucide="trash-2" class="w-4 h-4"></i>
+          </button>
+        </div>
+      `).join('');
+
+      // Admin Gallery List
+      document.getElementById('admin-gallery-list').innerHTML = appState.gallery.map(g => `
+        <div class="relative rounded-2xl overflow-hidden border border-slate-200 group aspect-[4/3]">
+          <img src="${g.image}" class="w-full h-full object-cover" />
+          <button onclick="deleteGalleryItem('${g.id}')" class="absolute top-2 right-2 p-1.5 rounded-lg bg-rose-600 text-white shadow">
+            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+          </button>
+          <div class="absolute bottom-0 inset-x-0 bg-black/70 text-white text-[11px] p-2 truncate">
+            ${escapeHtml(g.caption)}
+          </div>
+        </div>
+      `).join('');
+
+      // Admin Volunteers Inbox
+      document.getElementById('admin-volunteers-list').innerHTML = appState.volunteers.length
+        ? appState.volunteers.map(v => `
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs space-y-1">
+            <div class="flex justify-between font-bold text-indigo-950 text-sm">
+              <span>${escapeHtml(v.name)}</span>
+              <span class="text-emerald-700 text-xs">${escapeHtml(v.phone)}</span>
+            </div>
+            <div class="text-slate-600"><strong>Focus:</strong> ${escapeHtml(v.area)}</div>
+            <div class="text-slate-500">Address: ${escapeHtml(v.address)} • ${escapeHtml(v.date)}</div>
+          </div>
+        `).join('')
+        : '<p class="text-xs text-slate-400">No volunteer applications yet.</p>';
+
+      // Admin MoU Requests Inbox
+      document.getElementById('admin-mous-list').innerHTML = appState.mous.length
+        ? appState.mous.map(m => `
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs space-y-1">
+            <div class="flex justify-between font-bold text-indigo-950 text-sm">
+              <span>${escapeHtml(m.orgName)}</span>
+              <span class="text-indigo-700 text-xs">${escapeHtml(m.phone)}</span>
+            </div>
+            <div class="text-slate-700"><strong>Rep:</strong> ${escapeHtml(m.repName)} (${escapeHtml(m.email)})</div>
+            <p class="text-slate-600 pt-1">${escapeHtml(m.details)}</p>
+          </div>
+        `).join('')
+        : '<p class="text-xs text-slate-400">No MoU requests received yet.</p>';
+    }
+
+    // =========================================================================
+    // PUBLIC FORM SUBMISSIONS & INTERACTIONS
+    // =========================================================================
+    async function handleJoinSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('join-name').value.trim();
+      const fatherName = document.getElementById('join-father').value.trim();
+      const motherName = document.getElementById('join-mother').value.trim();
+      const phone = document.getElementById('join-phone').value.trim();
+      const email = document.getElementById('join-email').value.trim();
+      const aadhaarNumber = document.getElementById('join-aadhaar-num').value.trim();
+      const utr = document.getElementById('join-utr').value.trim();
+
+      const photoData = await readImageFile(document.getElementById('join-photo'));
+      const aadhaarPhotoData = await readImageFile(document.getElementById('join-aadhaar-photo'));
+
+      appState.members.unshift({
+        id: 'MEM-' + Date.now(),
+        name,
+        fatherName,
+        motherName,
+        phone,
+        email,
+        aadhaarNumber,
+        utr,
+        photo: photoData || makeAvatarSvg(name.slice(0, 2).toUpperCase(), '#059669'),
+        aadhaarPhoto: aadhaarPhotoData || makeAadhaarMockSvg(name, aadhaarNumber),
+        status: 'Pending',
+        joinedAt: new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })
+      });
+
+      saveState();
+      e.target.reset();
+      closeModal('join-modal');
+      showToast('Membership application submitted! Sent to Admin Dashboard for document verification.');
+    }
+
+    function handleVolunteerSubmit(e) {
+      e.preventDefault();
+      appState.volunteers.unshift({
+        id: 'vol-' + Date.now(),
+        name: document.getElementById('vol-name').value.trim(),
+        phone: document.getElementById('vol-phone').value.trim(),
+        email: document.getElementById('vol-email').value.trim(),
+        address: document.getElementById('vol-address').value.trim(),
+        area: document.getElementById('vol-area').value,
+        date: new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })
+      });
+      saveState();
+      e.target.reset();
+      closeModal('volunteer-modal');
+      showToast('Thank you! Your Volunteer registration has been received.');
+    }
+
+    function handleMouSubmit(e) {
+      e.preventDefault();
+      appState.mous.unshift({
+        id: 'mou-' + Date.now(),
+        orgName: document.getElementById('mou-org').value.trim(),
+        repName: document.getElementById('mou-rep').value.trim(),
+        phone: document.getElementById('mou-phone').value.trim(),
+        email: document.getElementById('mou-email').value.trim(),
+        details: document.getElementById('mou-details').value.trim(),
+        date: new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })
+      });
+      saveState();
+      e.target.reset();
+      closeModal('mou-modal');
+      showToast('MoU Request submitted! Our executive committee will contact you shortly.');
+    }
+
+    // =========================================================================
+    // ADMIN ACTIONS
+    // =========================================================================
+    function openAdminPortal() {
+      openModal('admin-login-modal');
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      const pw = document.getElementById('admin-password-input').value;
+      if (pw === 'admin123') {
+        closeModal('admin-login-modal');
+        document.getElementById('admin-password-input').value = '';
+        document.getElementById('admin-dashboard-overlay').classList.remove('hidden');
+        renderAll();
+      } else {
+        showToast('Invalid password. Use admin123 or click Instant Demo Login.', 'error');
+      }
+    }
+
+    function instantDemoAdminLogin() {
+      closeModal('admin-login-modal');
+      document.getElementById('admin-dashboard-overlay').classList.remove('hidden');
+      renderAll();
+    }
+
+    function closeAdminPortal() {
+      document.getElementById('admin-dashboard-overlay').classList.add('hidden');
+    }
+
+    function switchAdminTab(tabName) {
+      document.querySelectorAll('.admin-tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('admin-tab-' + tabName).classList.remove('hidden');
+
+      document.querySelectorAll('.admin-tab-btn').forEach(btn => {
+        btn.classList.remove('bg-indigo-950', 'text-white');
+        btn.classList.add('text-slate-600', 'hover:bg-slate-100');
+      });
+      const activeBtn = document.getElementById('tab-btn-' + tabName);
+      activeBtn.classList.add('bg-indigo-950', 'text-white');
+      activeBtn.classList.remove('text-slate-600', 'hover:bg-slate-100');
+    }
+
+    function toggleAddMemberForm() {
+      document.getElementById('admin-add-member-box').classList.toggle('hidden');
+    }
+
+    async function handleAdminAddMember(e) {
+      e.preventDefault();
+      const name = document.getElementById('adm-mem-name').value.trim();
+      const fatherName = document.getElementById('adm-mem-father').value.trim();
+      const motherName = document.getElementById('adm-mem-mother').value.trim();
+      const phone = document.getElementById('adm-mem-phone').value.trim();
+      const email = document.getElementById('adm-mem-email').value.trim();
+      const aadhaarNumber = document.getElementById('adm-mem-aadhaar').value.trim();
+
+      const photoData = await readImageFile(document.getElementById('adm-mem-photo'));
+      const aadhaarPhotoData = await readImageFile(document.getElementById('adm-mem-aadhaar-photo'));
+
+      appState.members.unshift({
+        id: 'MEM-' + Date.now(),
+        name,
+        fatherName,
+        motherName,
+        phone,
+        email,
+        aadhaarNumber,
+        utr: 'Admin Verified',
+        photo: photoData || makeAvatarSvg(name.slice(0, 2).toUpperCase(), '#1e1b4b'),
+        aadhaarPhoto: aadhaarPhotoData || makeAadhaarMockSvg(name, aadhaarNumber),
+        status: 'Approved',
+        joinedAt: new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })
+      });
+
+      saveState();
+      e.target.reset();
+      toggleAddMemberForm();
+      showToast('Member added & approved! Public counter incremented.');
+    }
+
+    function approveMember(id) {
+      const m = appState.members.find(x => x.id === id);
+      if (m) {
+        m.status = 'Approved';
+        saveState();
+        showToast(`${m.name} approved! Public member counter updated.`);
+      }
+    }
+
+    function deleteMember(id) {
+      appState.members = appState.members.filter(x => x.id !== id);
+      saveState();
+      showToast('Member record removed.');
+    }
+
+    function handleAddProgram(e) {
+      e.preventDefault();
+      appState.programs.unshift({
+        id: 'prog-' + Date.now(),
+        title: document.getElementById('prog-title').value.trim(),
+        date: document.getElementById('prog-date').value.trim(),
+        location: document.getElementById('prog-location').value.trim(),
+        description: document.getElementById('prog-desc').value.trim()
+      });
+      saveState();
+      e.target.reset();
+      showToast('New program published to homepage.');
+    }
+
+    function deleteProgram(id) {
+      appState.programs = appState.programs.filter(p => p.id !== id);
+      saveState();
+      showToast('Program removed.');
+    }
+
+    function saveNgoDetails() {
+      appState.ngoDetails = document.getElementById('admin-ngo-details-textarea').value;
+      saveState();
+      showToast('NGO Details updated on the main website.');
+    }
+
+    function handleAddBoardPost(e) {
+      e.preventDefault();
+      appState.posts.unshift({
+        id: 'post-' + Date.now(),
+        type: document.getElementById('post-board-type').value,
+        title: document.getElementById('post-title').value.trim(),
+        date: document.getElementById('post-date').value.trim(),
+        body: document.getElementById('post-body').value.trim()
+      });
+      saveState();
+      e.target.reset();
+      showToast('Published to public board!');
+    }
+
+    function deletePost(id) {
+      appState.posts = appState.posts.filter(p => p.id !== id);
+      saveState();
+      showToast('Entry deleted.');
+    }
+
+    async function handleScannerUpload(e) {
+      const dataUrl = await readImageFile(e.target);
+      if (dataUrl) {
+        appState.paymentScanner = dataUrl;
+        saveState();
+        showToast('Payment QR Scanner updated across website!');
+      }
+    }
+
+    async function handleAddLeader(e) {
+      e.preventDefault();
+      const name = document.getElementById('ldr-name').value.trim();
+      const role = document.getElementById('ldr-role').value.trim();
+      const bio = document.getElementById('ldr-bio').value.trim();
+      const photoData = await readImageFile(document.getElementById('ldr-photo'));
+
+      appState.leaders.push({
+        id: 'ldr-' + Date.now(),
+        name,
+        role,
+        bio,
+        photo: photoData || makeAvatarSvg(name.slice(0, 2).toUpperCase(), '#059669')
+      });
+      saveState();
+      e.target.reset();
+      showToast('Leadership member published!');
+    }
+
+    function deleteLeader(id) {
+      appState.leaders = appState.leaders.filter(l => l.id !== id);
+      saveState();
+      showToast('Leader removed.');
+    }
+
+    async function handleGalleryUpload(e) {
+      e.preventDefault();
+      const fileInput = document.getElementById('gal-file');
+      const caption = document.getElementById('gal-caption').value.trim();
+      const dataUrl = await readImageFile(fileInput);
+      if (dataUrl) {
+        appState.gallery.unshift({
+          id: 'gal-' + Date.now(),
+          caption,
+          image: dataUrl
+        });
+        saveState();
+        e.target.reset();
+        showToast('Photo uploaded to public gallery!');
+      }
+    }
+
+    function deleteGalleryItem(id) {
+      appState.gallery = appState.gallery.filter(g => g.id !== id);
+      saveState();
+      showToast('Photo deleted from gallery.');
+    }
+
+    // =========================================================================
+    // MODALS, LIGHTBOX & HELP DESK AI ASSISTANT
+    // =========================================================================
+    function openModal(id) {
+      document.getElementById(id).classList.remove('hidden');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.add('hidden');
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    function openLightbox(id) {
+      const item = appState.gallery.find(g => g.id === id);
+      if (!item) return;
+      document.getElementById('lightbox-img').src = item.image;
+      document.getElementById('lightbox-caption').textContent = item.caption;
+      openModal('lightbox-modal');
+    }
+
+    function toggleHelpDesk() {
+      document.getElementById('helpdesk-window').classList.toggle('hidden');
+    }
+
+    function askHelpDesk(topic) {
+      const container = document.getElementById('helpdesk-messages');
+      let userText = '';
+      let botReply = '';
+
+      if (topic === 'address') {
+        userText = 'Where is the office located?';
+        botReply = 'Our office is at <strong>Goshai Colony Road, Ward No. 2, Lanka, Assam 782446</strong>. Tap Call or WhatsApp below for directions.';
+      } else if (topic === 'join') {
+        userText = 'How do I become a member?';
+        botReply = 'Click <strong>Join Us</strong> at the top of the page, fill in your family & Aadhaar details, upload your photo & Aadhaar card, and scan the UPI QR code. For help, call <strong>+91 93877 94119</strong>.';
+      } else if (topic === 'mou') {
+        userText = 'How to apply for Volunteer or MoU?';
+        botReply = 'Use the <strong>Volunteer Work</strong> or <strong>MoU Request</strong> buttons in the hero section, or tap WhatsApp below to speak directly with our Secretary.';
+      }
+
+      container.innerHTML += `
+        <div class="bg-indigo-900 text-white p-2.5 rounded-2xl rounded-tr-none ml-8 text-xs">
+          ${userText}
+        </div>
+        <div class="bg-white p-3 rounded-2xl rounded-tl-none border border-slate-200 shadow-sm text-slate-700 text-xs">
+          ${botReply}
+        </div>
+      `;
+      container.scrollTop = container.scrollHeight;
+    }
+
+    // Initialize on load
+    window.addEventListener('DOMContentLoaded', () => {
+      renderAll();
+    });
+  </script>
+</body>
+</html>
